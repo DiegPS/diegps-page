@@ -71,6 +71,7 @@ export const projects: Project[] = [
     description:
       "Chats de Twitch y Kick, voz local, subtítulos en tiempo real y conexión a OBS. Menos ventanas entre tú y tu comunidad.",
     tags: ["TTS local", "WebSockets", "OBS"],
+    storeUrl: "https://apps.microsoft.com/detail/9nm3pvbtmwsx?hl=en-US&gl=MX",
   },
   {
     slug: "gachy",

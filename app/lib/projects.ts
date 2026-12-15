@@ -89,6 +89,7 @@ export const projects: Project[] = [
     description:
       "Historial, pity y planificación para Genshin Impact, Star Rail y ZZZ. Tus registros se guardan en una base de datos local.",
     tags: ["SQLite", "HoYoverse", "UIGF 4.2"],
+    storeUrl: "https://apps.microsoft.com/detail/9nwcnp6lw870?hl=en-US&gl=MX",
   },
   {
     slug: "godsense",
